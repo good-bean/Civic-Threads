@@ -456,12 +456,12 @@ article.product > a {
 
 /* Trust */
 .trust {
-    background: var(--coastal);
-    padding: 4rem max(2rem, calc((100% - var(--content-width)) / 2 + 2rem));
+    background: #607a76;
+    padding: 3rem max(3rem, calc((100% - var(--content-width)) / 2 + 2rem)) 2.5rem;
 }
 
 .trust > h3 {
-    color: #fff;
+    color: var(--charcoal);
     font-family: "Inter", Helvetica, Arial, sans-serif;
     font-size: 1.6rem;
     font-weight: 500;
@@ -475,18 +475,19 @@ article.product > a {
 }
 
 .labelCard {
-    padding: 2rem;
-    min-height: 160px;
+    background: #f3e6d3;
+    padding: 1.25rem;
+    min-height: 9rem;
 }
 
 .labelCard h4 {
-    font-size: 1.1rem;
+    font-size: 1rem;
     margin-bottom: 0.75rem;
 }
 
 .labelCard p {
     margin: 0;
-    font-size: 0.9rem;
+    font-size: 0.8rem;
 }
 
 /* Learn more */
